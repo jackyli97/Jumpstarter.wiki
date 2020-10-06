@@ -33,7 +33,7 @@
 
   * `author_id` references `users`
   * index on `author_id`
-  * category_id references `categories`
+  * `category_id` references `categories`
 
 **`rewards`**
 
