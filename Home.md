@@ -1,10 +1,9 @@
 Welcome to the FullStackProject wiki!
 
-#FullStackProject Design Documents
-Bluebird Live
+# FullStackProject Design Documents
 
-MVP list
-Schema
-Sample State
-Frontend routes and components
-Backend routes
+* [MVP list](https://github.com/jackyli97/FullStackProject/wiki/MVP-List)
+* Schema
+* Sample State
+* Frontend routes and components
+* Backend routes
