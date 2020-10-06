@@ -1,4 +1,5 @@
 # Postgres Database Schema
+
 **`users`**
 | column name     | data type | details          |
 |-----------------|-----------|------------------|
@@ -9,7 +10,9 @@
 | session_token   | string    | unique, not null |
 | biography       | text      |                  |
 | location        | string    |                  |
+
 **projects**
+
 | column name          | data type | details     |
 |----------------------|-----------|-------------|
 | title                | integer   | not null    |
@@ -22,7 +25,9 @@
 | cateogry_id          | int       | foreign key |
 | location             | str       | not null    |
 | campaign             | text      | optional    |
+
 **rewards**
+
 | column name        | data type | details     |
 |--------------------|-----------|-------------|
 | id                 | integer   | primary key |
@@ -32,13 +37,17 @@
 | estimated_delivery | date      | not null    |
 | shipping_loc       | string    | not null    |
 | cost               | int       | not null    |
+
 **backings**
+
 | column name | data type | details     |
 |-------------|-----------|-------------|
 | id          | integer   | primary key |
 | backer_id   | integer   | foreign key |
 | reward_id   | integer   | foreign key |
+
 **categories**
+
 | column name   | data type | details     |
 |---------------|-----------|-------------|
 | id            | integer   | primary key |
