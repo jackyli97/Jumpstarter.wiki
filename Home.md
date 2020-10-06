@@ -1,6 +1,6 @@
-Welcome to the FullStackProject wiki!
+Welcome to the Jumpstarter wiki!
 
-# FullStackProject Design Documents
+# Jumpstarter Design Documents
 
 * [MVP list](https://github.com/jackyli97/FullStackProject/wiki/MVP-List)
 * [Schema](https://github.com/jackyli97/FullStackProject/wiki/schema)
