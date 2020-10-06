@@ -1,32 +1,41 @@
 # Postgres Database Schema
 
 **`users`**
-| column name     | data type | details          |
-|-----------------|-----------|------------------|
-| id              | integer   | primary key      |
-| name            | str       | not null         |
-| email           | string    | not null, unique |
-| password_digest | string    | not null         |
-| session_token   | string    | unique, not null |
-| biography       | text      |                  |
-| location        | string    |                  |
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | str       | not null                  |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| biography       | text      |                           |
+| location        | string    |                           |
 
-**projects**
+  * index on `username, unique: true`
+  * index on `email, unique: true`
+  * index on `session_token, unique: true`
 
-| column name          | data type | details     |
-|----------------------|-----------|-------------|
-| title                | integer   | not null    |
-| description          | text      | not null    |
-| risks_and_challenges | text      | not null    |
-| author_id            | string    | foreign key |
-| amount_pledged       | int       | not null    |
-| funding_goal         | int       | not null    |
-| end_date             | date      | not null    |
-| cateogry_id          | int       | foreign key |
-| location             | str       | not null    |
-| campaign             | text      | optional    |
+**`projects`**
 
-**rewards**
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| id                   | integer   | primary key                    |
+| title                | integer   | not null                       |
+| description          | text      | not null                       |
+| risks_and_challenges | text      | not null                       |
+| author_id            | string    | not null, indexed, foreign key |
+| amount_pledged       | int       | not null                       |
+| funding_goal         | int       | not null                       |
+| end_date             | date      | not null                       |
+| cateogry_id          | int       | not null, foreign key          |
+| location             | str       | not null                       |
+| campaign             | text      | optional                       |
+
+  * `author_id` references `users`
+  * index on `author_id`
+  * category_id references `categories`
+
+**`rewards`**
 
 | column name        | data type | details     |
 |--------------------|-----------|-------------|
@@ -38,7 +47,11 @@
 | shipping_loc       | string    | not null    |
 | cost               | int       | not null    |
 
-**backings**
+  * `author_id` references `users`
+  * index on `email, unique: true`
+  * index on `session_token, unique: true`
+
+**`backings`**
 
 | column name | data type | details     |
 |-------------|-----------|-------------|
@@ -46,10 +59,12 @@
 | backer_id   | integer   | foreign key |
 | reward_id   | integer   | foreign key |
 
-**categories**
+  * `backer_id` references `users`
+  * `reward_id` references `rewards`
+
+**`categories`**
 
 | column name   | data type | details     |
 |---------------|-----------|-------------|
 | id            | integer   | primary key |
 | category_name | string    | not null    |
-
