@@ -6,6 +6,6 @@ Welcome to the Jumpstarter wiki!
 
  * [MVP list](https://github.com/jackyli97/FullStackProject/wiki/MVP-List)
  * [Schema](https://github.com/jackyli97/FullStackProject/wiki/schema)
- * Sample State
+ * [Sample State](https://github.com/jackyli97/Jumpstarter/wiki/sample-state)
  * Frontend routes and components
  * Backend routes
