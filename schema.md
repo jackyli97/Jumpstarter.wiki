@@ -19,7 +19,7 @@
 
 | column name          | data type | details                        |
 |----------------------|-----------|--------------------------------|
-| id                   | integer   | primary key                    |
+| id                   | integer   | not null, primary key          |
 | title                | integer   | not null                       |
 | description          | text      | not null                       |
 | risks_and_challenges | text      | not null                       |
@@ -29,7 +29,6 @@
 | end_date             | date      | not null                       |
 | cateogry_id          | int       | not null, foreign key          |
 | location             | str       | not null                       |
-| campaign             | text      | optional                       |
 
   * `author_id` references `users`
   * index on `author_id`
@@ -37,15 +36,15 @@
 
 **`rewards`**
 
-| column name        | data type | details     |
-|--------------------|-----------|-------------|
-| id                 | integer   | primary key |
-| project_id         | integer   | foreign key |
-| title              | string    | not null    |
-| description        | text      | not null    |
-| estimated_delivery | date      | not null    |
-| shipping_loc       | string    | not null    |
-| cost               | int       | not null    |
+| column name        | data type | details               |
+|--------------------|-----------|-----------------------|
+| id                 | integer   | not null, primary key |
+| project_id         | integer   | not null, foreign key |
+| title              | string    | not null              |
+| description        | text      | not null              |
+| estimated_delivery | date      | not null              |
+| shipping_loc       | string    | not null              |
+| cost               | int       | not null              |
 
   * `author_id` references `users`
   * index on `email, unique: true`
@@ -53,18 +52,18 @@
 
 **`backings`**
 
-| column name | data type | details     |
-|-------------|-----------|-------------|
-| id          | integer   | primary key |
-| backer_id   | integer   | foreign key |
-| reward_id   | integer   | foreign key |
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| backer_id   | integer   | not null, foreign key |
+| reward_id   | integer   | not null, foreign key |
 
   * `backer_id` references `users`
   * `reward_id` references `rewards`
 
 **`categories`**
 
-| column name   | data type | details     |
-|---------------|-----------|-------------|
-| id            | integer   | primary key |
-| category_name | string    | not null    |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| category_name | string    | not null              |
