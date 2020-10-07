@@ -8,4 +8,4 @@ Welcome to the Jumpstarter wiki!
  * [Schema](https://github.com/jackyli97/FullStackProject/wiki/schema)
  * [Sample State](https://github.com/jackyli97/Jumpstarter/wiki/sample-state)
  * [Frontend routes and components](https://github.com/jackyli97/Jumpstarter/wiki/frontend-routes)
- * Backend routes
+ * [Backend routes](https://github.com/jackyli97/Jumpstarter/wiki/backend-routes)
