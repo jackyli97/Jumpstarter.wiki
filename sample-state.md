@@ -1,40 +1,71 @@
 ```{
-  entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                name: "test creator",
+                email: "creator@testuser.com",
+                biography: "A mechanical engineer with a passion for product innovation.",
+                location: "San Francisco, CA"
+            },
+            2: {
+                id: 2,
+                name: "test backer",
+                email: "backer@testuser.com",
+                location: "Indianapolis, IN"
+            }
+        },
+        projects: {
+            1: {
+                id: 1,
+                title: "The Flying Skateboard",
+                description: "Just like the one in Back to the Future.",
+                risks_and_challenges: "Getting it approved for commercial use and passing states tests."
+                authorId: 1,
+                amounttPledged: 250,
+                funding_goal: 10000,
+                end_date: 12/01/2020,
+                categoryId: 1,
+                location: "San Francisco, CA"
+               }
+        },
+        rewards: {
+            1: {
+                id: 1,
+                projectId: 1,
+                title: "Early Backer Package",
+                description: "Pledge $250 and receive an exclusive limited edition colorway and safety kit",
+                estimatedDelivery: 01/02/2021,
+                shippingLoc: "Worldwide",
+                cost: 250,
+            }
+        },
+        backings: {
+            1: {
+                backerId: 1
+                rewardsId: 1
+            }
+            2: {
+                backerId: 2
+                rewardsId: 1
+        },
+        
+        categories: {
+            1: {
+                categoryName: "Technology"
+            }
+            2: {
+                categoryName: "Photography"
+            }
+       }
+    }
+    errors: {
+        login: ["The email address and password you entered do not match.]
+        search: ["We can't find projects that match your search
+Check out a collection of popular and recommended options below"]
+    }
+    session: { currentUserId: 2 }
+    ui: {
+        loading: true/false
+    }
 }
