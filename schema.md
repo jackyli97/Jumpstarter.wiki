@@ -34,6 +34,15 @@
   * index on `author_id`
   * `category_id` references `categories`
 
+**`comments`**
+
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| id                   | integer   | not null, primary key          |
+| comment              | integer   | not null                       |
+| project_id           | text      | not null, indexed, foreign_key |
+| commenter_id         | text      | not null, indexed, foreign key |
+
 **`rewards`**
 
 | column name        | data type | details               |
