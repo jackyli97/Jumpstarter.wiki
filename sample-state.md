@@ -29,6 +29,14 @@
                 location: "San Francisco, CA"
                }
         },
+        comments: {
+            1: {
+                id: 1,
+                comment: "I cannot wait to see this on the streets!",
+                project_id: 1,
+                commenter_id: 2,
+            }
+        },
         rewards: {
             1: {
                 id: 1,
