@@ -32,6 +32,17 @@
 
 * `DELETE /api/projects/id`- deletes a project
 
+**`comments`**
+
+* `GET /api/projects/:project_id/comments`- returns relevant comments (filtered by data/params)
+
+* `POST /api/projects/:project_id/rewards`- creates a new comment
+
+* `PATCH /api/projects/:project_id/comments/id`- updates a comment
+
+* `DELETE /api/projects/:project_id/comments/id`- deletes a comment
+
+
 **`rewards`**
 
 * `GET /api/projects/:project_id/rewards`- returns relevant rewards (filtered by data/params)
