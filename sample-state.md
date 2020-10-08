@@ -22,7 +22,7 @@
                 description: "Just like the one in Back to the Future.",
                 risks_and_challenges: "Getting it approved for commercial use and passing states tests."
                 authorId: 1,
-                amounttPledged: 250,
+                amountPledged: 500,
                 funding_goal: 10000,
                 end_date: 12/01/2020,
                 categoryId: 1,
@@ -51,9 +51,10 @@
         backings: {
             1: {
                 backerId: 1
-                rewardsId: 1
+                backingAmount: 250
             }
             2: {
+                backingAmount: 250
                 backerId: 2
                 rewardsId: 1
         },
