@@ -62,7 +62,3 @@
 * `GET /api/projects/:project_id/backings/id`- returns a backing
 
 * `POST /api/projects/:project_id/backings`- creates a new backing
-
-* `PATCH /api/projects/:project_id/backings/id`- updates a backing
-
-* `DELETE /api/projects/:project_id/backings/id`- deletes a backing
