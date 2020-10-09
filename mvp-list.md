@@ -30,7 +30,7 @@ FullStackProject, a KickStarter clone, is a funding platform for creative projec
 
 7. **Production README (10/20/2020, .5 day)**
 
-8. ** Bonus: Likes**
+8. **Bonus: Likes**
    * Users will have the option to like project listings
 
 9. **Bonus: Credit card payments**
