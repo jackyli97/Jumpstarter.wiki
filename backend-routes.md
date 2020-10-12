@@ -43,7 +43,7 @@
 
 **`rewards`**
 
-* `GET /api/projects/:project_id/rewards/:id`- returns a reward
+* `GET /api/projects/:project_id/rewards`- returns a reward
 
 * `POST /api/projects/:project_id/rewards`- creates a new reward
 
