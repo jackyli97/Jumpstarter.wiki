@@ -20,7 +20,7 @@
 | column name          | data type | details                        |
 |----------------------|-----------|--------------------------------|
 | id                   | integer   | not null, primary key          |
-| title                | integer   | not null                       |
+| title                | string    | not null                       |
 | description          | text      | not null                       |
 | risks_and_challenges | text      | not null                       |
 | updates              | text      |                                |
