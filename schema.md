@@ -34,6 +34,7 @@
 
   * `author_id` references `users`
   * index on `author_id`
+  * index on `category_id`
   * `category_id` references `categories`
 
 **`comments`**
