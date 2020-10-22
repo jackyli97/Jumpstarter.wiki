@@ -2,7 +2,7 @@ Welcome to the Jumpstarter wiki!
 
 # Jumpstarter Design Documents
 
-[Jumpstarter Live](#)
+[Jumpstarter Live](https://jumpstarter-app.herokuapp.com/#/)
 
  * [MVP list](https://github.com/jackyli97/FullStackProject/wiki/MVP-List)
  * [Schema](https://github.com/jackyli97/FullStackProject/wiki/schema)
